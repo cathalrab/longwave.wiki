@@ -35,3 +35,11 @@ There are five different perspectives on software quality according to Kitchenha
 - Final Perspective
  *Different perspectives may have different importance.*
 
+
+References
+ References:
+
+[1] A. Sukoco, Fac. of Comput. Sci., Univ. Bandar Lampung, Indonesia, 978-1-4673-1459-6, 14-15 Aug 2012
+
+[2] D. A. Garvin, Managing Quality - the strategic and competitive edge. New York, NY: Free Press [u.a.], 1988
+
